@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little World for Chum ♡</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #fff0f4;
+  color: #784c5c;
+  font-family: Georgia, serif;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 24px;
+}
+.card {
+  background: #fffafd;
+  border: 2px solid #f8c8d7;
+  border-radius: 25px;
+  padding: 35px 22px;
+  max-width: 430px;
+  width: 100%;
+  box-shadow: 0 10px 30px #e7b5c855;
+}
+h1 { color: #cf7896; font-size: 32px; }
+p { line-height: 1.8; font-size: 17px; }
+.heart { font-size: 48px; }
+button {
+  background: #e99ab5;
+  color: white;
+  border: 0;
+  border-radius: 25px;
+  padding: 13px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+#surprise { display: none; }
+.small { font-size: 13px; color: #b78396; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">🎀</div>
+  <h1>Hey Chum!</h1>
+  <p>Excuse me, Mr. Chum...</p>
+  <p>You've been selected for a very important mission.</p>
+  <p><b>Mission:</b> Survive Olive's unlimited nonsense. 😂</p>
+  <button onclick="openSurprise()">Accept Mission 💗</button>
+  <div id="surprise">
+    <p>MISSION ACCEPTED! 🎉</p>
+    <p>Congratulations! You are officially stuck with Olive's silly surprises. 😂</p>
+    <p>And honestly, that's a pretty good deal. ♡</p>
+    <div class="heart">🐱💕</div>
+  </div>
+  <p class="small">Made with a little madness by Olive ♡</p>
+</div>
+<script>
+function openSurprise() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+</body>
+</html>
